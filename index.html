@@ -1,279 +1,302 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AI Cyber Radar monitors actively exploited cybersecurity vulnerabilities using the official CISA KEV catalog. Get threat alerts directly in Telegram.">
-  <title>AI Cyber Radar — Cyber Threat Intelligence</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AI Cyber Radar monitors actively exploited vulnerabilities using the CISA KEV catalog. Get cybersecurity alerts directly in Telegram.">
+<meta name="theme-color" content="#071225">
+<title>AI Cyber Radar | Know the Threat. Act Early.</title>
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #080d18;
-      color: #f1f5f9;
-      line-height: 1.6;
-    }
-
-    header {
-      max-width: 1150px;
-      margin: auto;
-      padding: 28px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-size: 23px;
-      font-weight: bold;
-      letter-spacing: 0.5px;
-    }
-
-    .logo span {
-      color: #38bdf8;
-    }
-
-    .hero {
-      max-width: 950px;
-      margin: auto;
-      padding: 105px 24px 90px;
-      text-align: center;
-    }
-
-    .tag {
-      display: inline-block;
-      color: #38bdf8;
-      border: 1px solid #164e63;
-      background: #0c2536;
-      border-radius: 30px;
-      padding: 7px 16px;
-      font-size: 13px;
-      margin-bottom: 28px;
-    }
-
-    h1 {
-      font-size: clamp(38px, 7vw, 66px);
-      line-height: 1.12;
-      margin-bottom: 25px;
-    }
-
-    h1 span {
-      color: #38bdf8;
-    }
-
-    .hero p {
-      max-width: 690px;
-      margin: auto;
-      color: #a7b3c5;
-      font-size: 18px;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 35px;
-      padding: 15px 29px;
-      background: #0284c7;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 9px;
-      transition: 0.2s;
-    }
-
-    .button:hover {
-      background: #0369a1;
-      transform: translateY(-2px);
-    }
-
-    .section {
-      max-width: 1100px;
-      margin: auto;
-      padding: 65px 24px;
-    }
-
-    .section h2 {
-      text-align: center;
-      font-size: 32px;
-      margin-bottom: 16px;
-    }
-
-    .subtitle {
-      text-align: center;
-      color: #94a3b8;
-      margin-bottom: 40px;
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: #111b2c;
-      border: 1px solid #243247;
-      border-radius: 14px;
-      padding: 27px;
-    }
-
-    .card .icon {
-      font-size: 29px;
-      margin-bottom: 14px;
-    }
-
-    .card h3 {
-      font-size: 19px;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: #9eacbf;
-      font-size: 15px;
-    }
-
-    .source {
-      text-align: center;
-      background: #101c2c;
-      border: 1px solid #243247;
-      border-radius: 14px;
-      padding: 35px 20px;
-      margin-top: 35px;
-    }
-
-    .source a {
-      color: #38bdf8;
-    }
-
-    footer {
-      text-align: center;
-      padding: 35px 20px;
-      color: #64748b;
-      border-top: 1px solid #1e293b;
-      font-size: 14px;
-    }
-
-    @media (max-width: 600px) {
-      .hero {
-        padding-top: 75px;
-      }
-
-      .section h2 {
-        font-size: 27px;
-      }
-    }
-  </style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Arial,sans-serif;
+  background:#071225;
+  color:#edf7ff;
+  line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:auto;padding:0 24px}
+header{
+  border-bottom:1px solid #12375a;
+  background:#071225;
+}
+nav{
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{
+  width:53px;height:53px;
+  border:2px solid #00cfff;
+  border-radius:50%;
+  display:grid;place-items:center;
+  color:#42dcff;
+  box-shadow:0 0 18px #008bd766;
+  font-size:29px;
+}
+.brand-name{font-size:23px;font-weight:800}
+.brand-name span{color:#10c9f4}
+.nav-links{display:flex;gap:25px;color:#b9cde3;font-size:14px}
+.nav-links a:hover{color:#20d6ff}
+.btn{
+  display:inline-block;
+  background:linear-gradient(110deg,#0879db,#05bce9);
+  color:white;
+  padding:13px 23px;
+  border-radius:30px;
+  font-weight:bold;
+  box-shadow:0 0 22px #009ee955;
+  transition:.2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 30px #00bfff88}
+.hero{
+  padding:85px 0 65px;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:30px;
+}
+.tag{
+  display:inline-block;
+  border:1px solid #00bde8;
+  color:#37d9ff;
+  border-radius:30px;
+  padding:7px 15px;
+  font-size:12px;
+  letter-spacing:1px;
+  margin-bottom:22px;
+}
+h1{
+  font-size:clamp(42px,6vw,67px);
+  line-height:1.08;
+  margin-bottom:23px;
+}
+.cyan{color:#12cafa}
+.hero p{font-size:18px;color:#afc3d9;max-width:570px}
+.hero .btn{margin-top:30px}
+.radar{
+  width:min(100%,390px);
+  aspect-ratio:1;
+  margin:auto;
+  border:2px solid #00cfff;
+  border-radius:50%;
+  position:relative;
+  display:grid;
+  place-items:center;
+  background:
+    radial-gradient(circle,transparent 28%,#00cfff18 29%,transparent 30%),
+    radial-gradient(circle,transparent 48%,#00cfff25 49%,transparent 50%),
+    radial-gradient(circle at center,#073d69,#06182e 65%,#071225);
+  box-shadow:0 0 35px #00aaff55,inset 0 0 35px #00aaff33;
+}
+.radar:before,.radar:after{
+  content:"";
+  position:absolute;
+  border:1px solid #00bfff77;
+  border-radius:50%;
+}
+.radar:before{inset:15%}
+.radar:after{inset:30%}
+.radar-line{
+  position:absolute;
+  width:50%;height:2px;
+  background:linear-gradient(90deg,#00d9ff,transparent);
+  top:50%;left:50%;
+  transform-origin:left;
+  transform:rotate(-45deg);
+  box-shadow:0 0 12px #00d9ff;
+}
+.shield{
+  width:125px;height:145px;
+  display:grid;place-items:center;
+  background:linear-gradient(145deg,#126da9,#071b37);
+  border:3px solid #b6eeff;
+  clip-path:polygon(50% 0,95% 17%,88% 72%,50% 100%,12% 72%,5% 17%);
+  font-size:58px;
+  filter:drop-shadow(0 0 15px #00bfff);
+  z-index:2;
+}
+.dot{
+  position:absolute;
+  width:10px;height:10px;
+  background:#ff475d;border-radius:50%;
+  box-shadow:0 0 14px #ff475d;
+}
+.dot.one{top:25%;right:25%}
+.dot.two{bottom:29%;left:21%}
+.dot.three{top:48%;right:12%}
+.slogan{text-align:center;padding:15px 0 35px}
+.slogan h2{font-size:32px}
+.slogan p{color:#94b1ca}
+.features{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+  padding-bottom:40px;
+}
+.card{
+  background:linear-gradient(145deg,#10233e,#0a172b);
+  border:1px solid #21466a;
+  border-radius:14px;
+  padding:24px 20px;
+  transition:.2s;
+}
+.card:hover{border-color:#00bfff;transform:translateY(-3px)}
+.card .icon{font-size:31px;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:9px}
+.card p{color:#a6bad0;font-size:14px}
+.source{
+  border:1px solid #21466a;
+  border-radius:15px;
+  padding:30px;
+  background:#0b1c32;
+  margin-bottom:55px;
+  text-align:center;
+}
+.source p{color:#a6bad0;margin:8px 0}
+.source a{color:#22d2ff;text-decoration:underline}
+.cta{text-align:center;padding:10px 0 70px}
+.cta h2{font-size:30px;margin-bottom:10px}
+.cta p{color:#a6bad0;margin-bottom:24px}
+footer{
+  border-top:1px solid #173753;
+  padding:25px 0;
+  color:#8399b2;
+  font-size:13px;
+  text-align:center;
+}
+footer a{color:#36cfff}
+@media(max-width:850px){
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr;text-align:center;padding-top:60px}
+  .hero p{margin:auto}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .radar{width:min(80%,320px)}
+}
+@media(max-width:500px){
+  .features{grid-template-columns:1fr}
+  .brand-name{font-size:19px}
+  nav .btn{padding:10px 14px;font-size:12px}
+  .hero{padding-top:45px}
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <div class="logo">AI Cyber <span>Radar</span></div>
-  </header>
+<header>
+<div class="container">
+<nav>
+  <a class="brand" href="#">
+    <div class="brand-icon">◉</div>
+    <div class="brand-name">AI Cyber <span>Radar</span></div>
+  </a>
 
-  <main>
-    <section class="hero">
-      <div class="tag">CYBER THREAT INTELLIGENCE</div>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#source">CISA</a>
+  </div>
 
-      <h1>
-        Stay Ahead of<br>
-        <span>Cyber Threats</span>
-      </h1>
+  <a class="btn" href="https://t.me/AICyberRadarBot" target="_blank" rel="noopener noreferrer">Telegram Bot →</a>
+</nav>
+</div>
+</header>
 
-      <p>
-        Monitor actively exploited vulnerabilities.
-        Receive cybersecurity alerts and threat intelligence
-        directly in Telegram.
-      </p>
+<main>
+<div class="container">
 
-      <a class="button"
-         href="https://t.me/AICyberRadarBot"
-         target="_blank"
-         rel="noopener noreferrer">
-        Open Telegram Bot →
-      </a>
-    </section>
+<section class="hero">
+  <div>
+    <div class="tag">CYBER THREAT INTELLIGENCE</div>
+    <h1>Stay Ahead of<br><span class="cyan">Cyber Threats</span></h1>
+    <p>
+      Monitor actively exploited vulnerabilities.
+      Receive cybersecurity alerts and threat intelligence
+      directly in Telegram.
+    </p>
+    <a class="btn" href="https://t.me/AICyberRadarBot" target="_blank" rel="noopener noreferrer">
+      ✈ Open Telegram Bot →
+    </a>
+  </div>
 
-    <section class="section">
-      <h2>Know the Threat. Act Early.</h2>
-      <p class="subtitle">
-        Essential vulnerability intelligence in one place.
-      </p>
+  <div class="radar" aria-label="Radar and shield illustration">
+    <div class="radar-line"></div>
+    <div class="shield">♙</div>
+    <div class="dot one"></div>
+    <div class="dot two"></div>
+    <div class="dot three"></div>
+  </div>
+</section>
 
-      <div class="features">
-        <div class="card">
-          <div class="icon">🚨</div>
-          <h3>Threat Alerts</h3>
-          <p>
-            Receive notifications when new actively exploited
-            vulnerabilities are added to the CISA catalog.
-          </p>
-        </div>
+<section class="slogan" id="about">
+  <h2>Know the Threat. <span class="cyan">Act Early.</span></h2>
+  <p>Essential vulnerability intelligence in one place.</p>
+</section>
 
-        <div class="card">
-          <div class="icon">🔍</div>
-          <h3>CVE Search</h3>
-          <p>
-            Search vulnerabilities by CVE identifier,
-            vendor or product directly through Telegram.
-          </p>
-        </div>
+<section class="features" id="features">
+  <div class="card">
+    <div class="icon">🚨</div>
+    <h3>Threat Alerts</h3>
+    <p>Receive notifications when new actively exploited vulnerabilities are added to the CISA catalog.</p>
+  </div>
 
-        <div class="card">
-          <div class="icon">📊</div>
-          <h3>Threat Intelligence</h3>
-          <p>
-            Access vulnerability descriptions, remediation
-            recommendations and known ransomware activity.
-          </p>
-        </div>
+  <div class="card">
+    <div class="icon">🔍</div>
+    <h3>CVE Search</h3>
+    <p>Search vulnerabilities by CVE identifier, vendor or product directly through Telegram.</p>
+  </div>
 
-        <div class="card">
-          <div class="icon">🔔</div>
-          <h3>Automatic Monitoring</h3>
-          <p>
-            Automated daily synchronization with the
-            official CISA Known Exploited Vulnerabilities catalog.
-          </p>
-        </div>
-      </div>
+  <div class="card">
+    <div class="icon">📊</div>
+    <h3>Threat Intelligence</h3>
+    <p>Access vulnerability descriptions, remediation recommendations and known ransomware activity.</p>
+  </div>
 
-      <div class="source">
-        <h3>Powered by Official CISA Data</h3>
-        <p>
-          Our vulnerability monitoring is based on the
-          Known Exploited Vulnerabilities (KEV) catalog.
-        </p>
-        <p style="margin-top: 12px;">
-          <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-             target="_blank"
-             rel="noopener noreferrer">
-            Explore the CISA KEV Catalog →
-          </a>
-        </p>
-      </div>
-    </section>
+  <div class="card">
+    <div class="icon">🔔</div>
+    <h3>Automatic Monitoring</h3>
+    <p>Daily synchronization with the official CISA Known Exploited Vulnerabilities catalog.</p>
+  </div>
+</section>
 
-    <section class="section" style="text-align:center;">
-      <h2>Stay Informed. Stay Protected.</h2>
-      <p class="subtitle">
-        Start monitoring cybersecurity threats today.
-      </p>
-      <a class="button"
-         href="https://t.me/AICyberRadarBot"
-         target="_blank"
-         rel="noopener noreferrer">
-        Get Started — It's Free
-      </a>
-    </section>
-  </main>
+<section class="source" id="source">
+  <h2>Powered by CISA KEV Data</h2>
+  <p>
+    Vulnerability monitoring is based on the official
+    Known Exploited Vulnerabilities catalog.
+  </p>
+  <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+     target="_blank" rel="noopener noreferrer">
+    Explore the CISA KEV Catalog →
+  </a>
+  <p style="font-size:12px;margin-top:15px">
+    AI Cyber Radar is an independent project and is not affiliated with or endorsed by CISA.
+  </p>
+</section>
 
-  <footer>
-    © 2026 AI Cyber Radar. Independent cybersecurity monitoring service.
-  </footer>
+<section class="cta">
+  <h2>Stay Informed. Stay Protected.</h2>
+  <p>Start monitoring cybersecurity threats today.</p>
+  <a class="btn" href="https://t.me/AICyberRadarBot" target="_blank" rel="noopener noreferrer">
+    Get Started — It's Free
+  </a>
+</section>
+
+</div>
+</main>
+
+<footer>
+<div class="container">
+  © 2026 AI Cyber Radar. Independent cybersecurity monitoring service.
+</div>
+</footer>
 
 </body>
 </html>
