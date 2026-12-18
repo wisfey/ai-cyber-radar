@@ -29,14 +29,11 @@ nav{
   gap:20px;
 }
 .brand{display:flex;align-items:center;gap:12px}
-.brand-icon{
-  width:53px;height:53px;
-  border:2px solid #00cfff;
-  border-radius:50%;
-  display:grid;place-items:center;
-  color:#42dcff;
-  box-shadow:0 0 18px #008bd766;
-  font-size:29px;
+.brand-logo {
+  width: 53px;
+  height: 53px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px #00bfff66);
 }
 .brand-name{font-size:23px;font-weight:800}
 .brand-name span{color:#10c9f4}
@@ -192,7 +189,7 @@ footer a{color:#36cfff}
 <div class="container">
 <nav>
   <a class="brand" href="#">
-    <div class="brand-icon">◉</div>
+    <img src="logo.png" alt="AI Cyber Radar" class="brand-logo">
     <div class="brand-name">AI Cyber <span>Radar</span></div>
   </a>
 
